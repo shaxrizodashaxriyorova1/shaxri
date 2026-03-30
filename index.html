@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shaxriyorova Shaxrizoda - Turonbank Assistant Agent, Brand Face & Coordinator.">
+  <title>Shaxrizoda Portfolio</title>
+  <!-- Google Fonts: Outfit and Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-blobs">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+</div>
+
+<header>
+  <div class="container header-content">
+    <h1 class="logo">Shaxrizoda<span>.</span></h1>
+
+    <nav>
+      <a href="#home" data-key="nav-home">Bosh sahifa</a>
+      <a href="#about" data-key="nav-about">Men haqimda</a>
+      <a href="#education" data-key="nav-edu">Ta'lim</a>
+      <a href="#experience" data-key="nav-exp">Ish</a>
+      <a href="#skills" data-key="nav-skills">Ko‘nikmalar</a>
+      <a href="#projects" data-key="nav-proj">Loyihalar</a>
+      <a href="#contact" data-key="nav-contact">Bog‘lanish</a>
+    </nav>
+
+    <div class="controls">
+      <button id="theme-toggle" onclick="toggleTheme()" aria-label="Toggle Theme">🌙</button>
+      <div class="lang-selector">
+        <select onchange="changeLang(this.value)" id="lang-select">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section id="home" class="hero fade-in">
+    <div class="hero-text">
+      <span class="badge" id="hero-badge">Turonbank Jamoasi</span>
+      <h2 id="home-title">Salom!</h2>
+      <p id="home-text">Men Shaxrizoda — Turonbank hodimi va media sohasiga qiziquvchi brend face-man.</p>
+      <div class="cta-group">
+        <a href="#contact" class="btn btn-primary" id="btn-contact">Bog‘lanish</a>
+        <a href="#projects" class="btn btn-secondary" id="btn-explore">Loyihalar</a>
+      </div>
+    </div>
+    <div class="hero-image">
+       <div class="image-wrapper">
+         <div class="abstract-card"></div>
+       </div>
+    </div>
+  </section>
+
+  <section id="about" class="fade-in">
+    <div class="section-header">
+      <h2 id="about-title">Men haqimda</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="glass-card">
+      <p id="about-text">
+        Men ko‘pincha brend face va media sohasiga qiziqaman. 
+        Instagram yuritishni yoqtiraman. Kreativ yondashuv va muloqot — mening kuchli tomonlarim.
+      </p>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <div class="section-header">
+      <h2 id="edu-title">Ta'lim</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="grid">
+      <div class="glass-card education-item">
+        <div class="year">2021 — Hozirgacha</div>
+        <h3 id="edu-inst">Ranch universiteti</h3>
+        <p id="edu-text">Iqtisod yo'nalishi, 3-kurs talabasi</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="fade-in">
+    <div class="section-header">
+      <h2 id="exp-title">Ish tajribasi</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="experience-timeline">
+      <div class="glass-card experience-item">
+        <div class="badge-tag">1.5 yil</div>
+        <h3 id="exp-role">Yordamchi agent</h3>
+        <p class="company">Turonbank</p>
+        <p id="exp-desc">Agentlik sohasida mijozlarga xizmat ko'rsatish va bank mahsulotlarini targ'ib qilish. 2 marta "Eng yaxshi agent" nominatsiyasi g'olibi.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <div class="section-header">
+      <h2 id="skills-title">Ko'nikmalar</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fa-solid fa-file-word"></i></div>
+        <h3>Microsoft Word</h3>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fa-solid fa-file-excel"></i></div>
+        <h3>Microsoft Excel</h3>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fa-solid fa-camera-retro"></i></div>
+        <h3>Content Creation</h3>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fa-solid fa-hashtag"></i></div>
+        <h3>Instagram Style</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="fade-in">
+    <div class="section-header">
+      <h2 id="proj-title">Loyihalar</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="grid">
+      <!-- Project 1 -->
+      <div class="glass-card project-card-item">
+        <div class="project-img" style="background-image: url('project1.jpg');"></div>
+        <div class="project-info">
+          <h3>Financopedia</h3>
+          <span class="role-tag">Koordinator</span>
+          <p id="proj-text">
+            Iqtisodchilar uchun startup platforma. 
+            Biz yosh mutaxassislarga iqtisodiy bilimlarni samarali o'rganishda yordam beramiz.
+          </p>
+          <a href="https://fncp.uz" class="project-link" target="_blank">fncp.uz <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+      </div>
+      
+      <!-- Project 2 -->
+      <div class="glass-card project-card-item">
+        <div class="project-img" style="background-image: url('project2.jpg');"></div>
+        <div class="project-info">
+          <h3 id="proj2-title">Shaxmat Musobaqasi</h3>
+          <p id="proj2-text">"Yoshlar ishlari agentligi" tomonidan tashkil etilgan iqtisodchilar va yoshlar o'rtasidagi musobaqa koordinatori.</p>
+        </div>
+      </div>
+
+       <!-- Project 3 - (Optional or Placeholder visual) -->
+       <div class="glass-card project-card-item">
+        <div class="project-img" style="background-image: url('profile.jpg');"></div>
+        <div class="project-info">
+          <h3 id="proj3-title">Media & Branding</h3>
+          <p id="proj3-text">Media sohasidagi loyihalar va shaxsiy brending bo'yicha kreativ ishlar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="contact" class="fade-in">
+    <div class="section-header">
+      <h2 id="contact-title">Bog‘lanish</h2>
+      <div class="underline"></div>
+    </div>
+    <div class="contact-grid">
+      <a href="tel:+998330434040" class="contact-card">
+        <span class="icon"><i class="fa-solid fa-phone"></i></span>
+        <div>
+          <p>Phone</p>
+          <p>+998330434040</p>
+        </div>
+      </a>
+      <a href="mailto:shaxrizodashaxriyorova1@gmail.uz" class="contact-card">
+        <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+        <div>
+          <p>Email</p>
+          <p>shaxrizodashaxriyorova1@gmail.uz</p>
+        </div>
+      </a>
+      <a href="https://t.me/waxriz40" target="_blank" class="contact-card">
+        <span class="icon"><i class="fa-brands fa-telegram"></i></span>
+        <div>
+          <p>Telegram</p>
+          <p>@waxriz40</p>
+        </div>
+      </a>
+      <a href="https://instagram.com/shakhriyorova.sh" target="_blank" class="contact-card">
+        <span class="icon"><i class="fa-brands fa-instagram"></i></span>
+        <div>
+          <p>Instagram</p>
+          <p>@shakhriyorova.sh</p>
+        </div>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="fade-in">
+  <div class="container footer-content">
+    <div class="footer-socials">
+      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://instagram.com/shakhriyorova.sh"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://t.me/waxriz40"><i class="fa-brands fa-telegram"></i></a>
+    </div>
+    <p>&copy; 2024 Shaxrizoda. Designed with <i class="fa-solid fa-heart"></i></p>
+  </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
